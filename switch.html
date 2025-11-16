@@ -1,10 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Title</title>
 </head>
 <body>
-$END$
+       <input type="text" id="nhap" placeholder="nhap so">
+       <button type="button" onclick="kiemtra()">kiem tra</button>
+<p id="ketqua"></p>
 </body>
 </html>
+<script>
+    function kiemtra()
+    {
+        let inputso=document.getElementById('nhap').value;
+        let so=parseInt(inputso);
+        switch(true){
+            case (so< 0):
+                document.getElementById('ketqua').innerHTML= "-1";
+               break;
+            case (so>0):
+                document.getElementById('ketqua').innerHTML= "1";
+                break;
+            default: document.getElementById('ketqua').innerHTML= "0";
+        }
+
+    }
+</script>

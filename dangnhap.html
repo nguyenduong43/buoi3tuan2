@@ -1,10 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Title</title>
 </head>
 <body>
-$END$
+     <input type="text" id="taikhoan" placeholder="nhap tk...">
+     <br><br>
+     <input type="text" id="matkhau" placeholder="nhap mk...">
+     <br>
+     <button onclick="login()">dangnhap</button>
+     <p id="ketqua"></p>
 </body>
 </html>
+<script>
+   function login() {
+       let tk=document.getElementById('taikhoan').value;
+       let mk=document.getElementById('matkhau').value;
+       if ((tk=="") || (mk=="")) document.getElementById('ketqua').innerHTML= "Canceled";
+       else
+       if ((tk=='Admin') && (mk=='TheMaster')) document.getElementById('ketqua').innerHTML='Welcome!';
+       else if (tk!='Admin')  document.getElementById('ketqua').innerHTML= "I don’t know you";
+       else if (mk!='TheMaster') document.getElementById('ketqua').innerHTML="Wrong password";
+
+   }
+
+</script>

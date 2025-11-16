@@ -1,10 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Title</title>
 </head>
 <body>
-$END$
+     <input type="text" id="a" placeholder="nhap a">
+     <input type="text" id="b" placeholder="nhap b">
+     <button type="button" onclick="kiemtra()">kiemtra</button>
+     <p id="ketqua"></p>
+<hr>
+     <input type="text" id="c" placeholder="nhap c">
+      <button type="button" onclick="kiemtra1()">kiemtra</button>
+      <p id="ketqua1"></p>
 </body>
 </html>
+<script>
+    function kiemtra()
+    {
+        let inputa=document.getElementById('a').value;
+        let a=parseInt(inputa);
+        let inputb=document.getElementById('b').value;
+        let b=parseInt(inputb);
+         c=(a+b<4) ? "Below":"Over";
+        document.getElementById('ketqua').innerHTML=c;
+
+    }
+    function kiemtra1()
+    {
+       let c=document.getElementById('c').value;
+       let message= (c=='Employee')?
+           'hello':
+           (c=='Director')?
+               'Greeting':
+               (c=='')?
+                   'no login':''
+        document.getElementById('ketqua1').innerHTML=message;
+    }
+</script>

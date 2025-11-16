@@ -1,10 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Title</title>
 </head>
 <body>
-$END$
+     <input type="text" id="nam" placeholder="nhap nam ...">
+     <button onclick="lich()">tinh nam </button>
+     <p id="ketqua"></p>
+     <hr>
+     <p>What is the “official” name of JavaScript?</p>
+     <input type="text" id="traloi" placeholder="nhap cau tra loi ...">
+     <button onclick="hoi()">tra loi </button>
+     <p id="ketqua1"></p>
 </body>
 </html>
+<script>
+    function lich()
+    {
+        let inputnam=document.getElementById('nam').value;
+        let nam=parseInt(inputnam);
+        if (nam%4==0)
+            if (nam%100==0) document.getElementById('ketqua').innerHTML=+nam+" la nam khong nhuan";
+             else document.getElementById('ketqua').innerHTML=+nam+" la nam nhuan";
+        else document.getElementById('ketqua').innerHTML=+nam+" la nam khong nhuan";
+    }
+    function hoi()
+    {
+        let traloi=document.getElementById('traloi').value;
+        if (traloi=="ECMAScript") document.getElementById('ketqua1').innerHTML="RIGHT";
+        else document.getElementById('ketqua1').innerHTML="Didn’t know? ECMAScript!";
+    }
+</script>

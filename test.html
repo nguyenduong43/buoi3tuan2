@@ -1,10 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Title</title>
 </head>
 <body>
-$END$
+<button type="button" onclick="test()">Click Me</button>
+<p id="ketqua"></p>
 </body>
 </html>
+<script>
+    function test() {
+        let day;
+        switch (new Date().getDay()) {
+            case 0:
+                day="chu nhat"
+                break;
+            case 1:
+                day="thu hai"
+                break;
+            case 2:
+                day="thu ba"
+                break;
+            case 3:
+                day="thu tu"
+                break;
+            case 4:
+                day="Thu nam"
+                break;
+            case 5:
+                day="Thu 6"
+                break;
+            case 6:
+                day="Thu bay"
+                break;
+
+        }
+        document.getElementById("ketqua").innerHTML = day;
+    }
+</script>
